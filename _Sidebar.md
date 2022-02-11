@@ -1,5 +1,5 @@
-[Home](https://github.com/apeck12/sfx_utils/wiki)
+[[Home]]
 - [[Detectors]]
-  - [Detector calibration](https://github.com/apeck12/sfx_utils/wiki/Detector-calibration)
-  - [Detector geometry](https://github.com/apeck12/sfx_utils/wiki/Detector-Geometry)
-- [Timetool analysis](https://github.com/apeck12/sfx_utils/wiki/Timetool-analysis)
+  - [[Detector calibration]]
+  - [[Detector geometry]]
+- [[Timetool analysis]]
