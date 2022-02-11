@@ -1,0 +1,1 @@
+Detectors also wear a mask
