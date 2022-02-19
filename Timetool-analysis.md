@@ -20,6 +20,10 @@ The workflow for the different cases is described below:
 
 This will create .txt files for each run in range [run_start run_end] of experiment 'expID', containing a stamp and the time delay in fs for each shot. If diagnostics == True, the files will also contain information of edge_pos(px), edge_fwhm and amplitude.
 
+You can also always TT diagnostics for a run calling:
+
+`edge_pos, edge_fwhm, edge_amp = get_diagnostics(run)`
+
 2. You'll want to redo the TT analysis. Before doing so, you will need to perform the calibration first:
 
 `from xx import *`
@@ -34,6 +38,11 @@ When you've done the calibration, you can use the model as input for 'get_delay'
 `get_delay(run_start, run_end, roi='30 50', expID, outDir, calib_model=model, diagnostics = False)`
 
 Watch out! The ROI is just a guess, also calling different parameters will be different for different beamlines.
+
+Again you can retrieve the TT diagnostics:
+
+`edge_pos, edge_fwhm, edge_amp = get_diagnostics(run, direct=False, roi='30 50')`
+
 
 
 
