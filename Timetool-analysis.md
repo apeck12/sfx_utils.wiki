@@ -13,18 +13,18 @@ The workflow for the different cases is described below:
 
 1. You're pretty much ready to go, for the different runs, you can simply calculate the delay times:
 
-`
-from xx import *
 
-get_delay(run_start, run_end, roi='30 50', expID, outDir, calib_model=[], diagnostics = False)`
+`from xx import *`
+
+`get_delay(run_start, run_end, roi='30 50', expID, outDir, calib_model=[], diagnostics = False)`
 
 This will create .txt files for each run in range [run_start run_end] of experiment 'expID', containing a stamp and the time delay in fs for each shot. If diagnostics == True, the files will also contain information of edge_pos(px), edge_fwhm and amplitude.
 
 2. You'll want to redo the TT analysis. Before doing so, you will need to perform the calibration first:
 
-`from xx import *
+`from xx import *`
 
-model = TTcalib(roi, calib_run, exp, make_plot=False, poly=2)`
+`model = TTcalib(roi, calib_run, exp, make_plot=False, poly=2)`
 
 When first doing the calibration first, maybe set 'make_plot=True' so you see what is happening. If the correlation is linear, set 'poly=1'.
 This will fit edge_pos vs. set delay time, and return a model consisting of 2 or 3 parameters for poly=1 and poly=2, respectively.
