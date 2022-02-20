@@ -14,7 +14,7 @@ The workflow for the different cases is described below:
 1. You're pretty much ready to go, for the different runs, you can simply calculate the delay times:
 
 
-`from xx import *`
+`from TT_functions import *`
 
 `get_delay(run_start, run_end, roi='30 50', expID, outDir, calib_model=[], diagnostics = False)`
 
@@ -26,7 +26,7 @@ You can also always TT diagnostics for a run calling:
 
 2. You'll want to redo the TT analysis. Before doing so, you will need to perform the calibration first:
 
-`from xx import *`
+`from TT_functions import *`
 
 `model = TTcalib(roi, calib_run, exp, make_plot=False, poly=2)`
 
