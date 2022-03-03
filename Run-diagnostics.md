@@ -4,10 +4,10 @@ Below we describe a few tools to aid analyzing experimental runs.
 
 The following computes a powder pattern and visualizes the intensity distribution, including spatially to identify regions of the detector with problematic pixels:
 ```
-from geom_opt import *
+from sfx_utils.diagnostics.geom_opt import GeomOpt
 
 geom_opt = GeomOpt(exp='cxip20719', run=34, det_type='jungfrau4M')
-powder = geom_opt.compute_powder(n_images=500, batch_size=50, plot=True)
+powder = geom_opt.compute_powder(n_images=1000, batch_size=50, plot=True)
 ```
 ![151268716-e335a91b-356c-4c29-8011-f2b9f282c13b](https://user-images.githubusercontent.com/6363287/154598895-48d555d9-a8f2-4f79-84fa-c1a993c089df.png)
 
@@ -15,7 +15,7 @@ powder = geom_opt.compute_powder(n_images=500, batch_size=50, plot=True)
 
 The following can be used to track various event/image statistics over the course of the run:
 ```
-from run_diagnostics import *
+from sfx_utils.diagnostics.run import RunDiagnostics
 
 rd = RunDiagnostics(exp='mfxp19619', run=19, det_type='epix10k2M')
 rd.compute_run_stats(n_images=1500, batch_size=50, max_devs=100)
