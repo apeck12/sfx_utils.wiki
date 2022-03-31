@@ -7,7 +7,7 @@ The following computes a powder pattern and visualizes the intensity distributio
 from sfx_utils.diagnostics.run import RunDiagnostics
 
 rd = RunDiagnostics(exp='cxip20719', run=34, det_type='jungfrau4M')
-rd.compute_run_stats(n_images=1500)
+rd.compute_run_stats(n_images=1500, powder_only=True)
 rd.visualize_powder()
 ```
 ![151268716-e335a91b-356c-4c29-8011-f2b9f282c13b](https://user-images.githubusercontent.com/6363287/154598895-48d555d9-a8f2-4f79-84fa-c1a993c089df.png)
