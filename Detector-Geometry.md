@@ -7,7 +7,7 @@ The `GeomOpt` class estimates the detector distance based on the fact that rings
 from sfx_utils.diagnostics.geom_opt import GeomOpt
 
 geom_opt = GeomOpt(exp='mfxp19619', run=19, det_type='epix10k2M')
-geom_opt.opt_distance(powder='powder_max.npy", plot=True)
+geom_opt.opt_distance(powder="powder_max.npy", plot=True)
 ```
 and yields the following information:
 ```
